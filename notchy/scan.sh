@@ -26,6 +26,7 @@ LIST=$({ mdfind -name "Notchy Dive" 2>/dev/null
 if [ -z "$KEEP" ]; then
   echo "I could not find an installed Notchy. Delete nothing below."
 fi
+echo "=== scan v2 - keeping: ${KEEP:-NONE FOUND} ==="
 echo "=== every Notchy bundle on this Mac ==="
 printf '%s\n' "$LIST" | while read -r A; do
   [ -d "$A" ] || continue
