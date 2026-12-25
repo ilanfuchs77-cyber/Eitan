@@ -1,6 +1,6 @@
 {
-  "build": 1799000007,
-  "notes": "Board moves now use the real cursor: press on the piece, move, release, the way a person would. Falls back to tap-piece, tap-square if the drag is refused.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000007.zip",
-  "sha256": "5787bf51d9c297098cef79c070e7422fc89d236464769c0a3b33d49cf4e1343a"
+  "build": 1799000008,
+  "notes": "3D modelling for printing. Say what you want in plain words and Notchy writes a solid STL to Desktop/Notchy Models, then offers to open it in your slicer. Cubes, plates, spheres, cylinders, tubes, washers, cones, rings, with holes and rounded corners. Nothing to install.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000008.zip",
+  "sha256": "36504e1950f49b4d909dc42ddac68ec2d7f4c4d3a61a5dc937450daf5411f63b"
 }
