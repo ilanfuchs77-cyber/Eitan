@@ -1,6 +1,6 @@
 {
-  "build": 1799000009,
-  "notes": "Fixes the build error in 1799000008: handing the file to a slicer is an async call and needed awaiting. Same 3D modelling as that build.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000009.zip",
-  "sha256": "ba8caf72a85d808b02277f9cd601b99f3abf3f3dcccf7fdb77fcac7a781890fc"
+  "build": 1799000010,
+  "notes": "Fixes the name clash that stopped 1799000009 building. Same 3D modelling: say what you want and Notchy writes an STL to Desktop/Notchy Models.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000010.zip",
+  "sha256": "ce6f085ce3993e7e64973f3adc475f8955d316226be7e4e2edf2ac2525125180"
 }
