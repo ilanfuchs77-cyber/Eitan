@@ -1,6 +1,6 @@
 {
-  "build": 1799000022,
-  "notes": "Reads the board after it has stopped moving, so the engine is never asked about a position that has already changed. A dead engine now costs one move instead of the game, a position that cannot exist is never sent, and every move is written to Desktop/notchy-chess.log so a lost game can be examined rather than guessed at.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000022.zip",
-  "sha256": "8d9a45f3379f11d8ee95662565fda36b5693ad96b8fb661e4e9db9ca437eee45"
+  "build": 1799000023,
+  "notes": "The log showed a quarter of Stockfish's moves never reaching the board, including a rook that was meant to take the queen. A move was counted as made whenever the board changed - which it did anyway, because the opponent had replied. Now a move counts only when our own piece is standing on the square we aimed at, a refused move is tried again instead of being announced, and Notchy waits for the opponent's reply rather than moving twice in a row.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000023.zip",
+  "sha256": "a8219ee9395b2d88cbd8621622c7c61d7b9b90f0bb5bdeef44fa76edbfce7d9d"
 }
