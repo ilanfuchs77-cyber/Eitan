@@ -32,6 +32,7 @@ if [ ! -x "$APP" ]; then
 fi
 echo "=== self tests ==="
 "$APP" --test-model
+"$APP" --test-webchess
 "$APP" --test-control
 echo "=== modelling apps on this Mac ==="
 "$APP" --apps

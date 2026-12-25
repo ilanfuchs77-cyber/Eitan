@@ -1,6 +1,6 @@
 {
-  "build": 1799000024,
-  "notes": "Answers now appear as they are written instead of after they are finished, the model is loaded quietly at launch so the first question does not pay for it, and a short question no longer gets the budget and the thinking time of a hard one.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000024.zip",
-  "sha256": "661463eeeaa977cd275f7401e16d05996b357fd2849e71f6ca49a5fd8ab90910"
+  "build": 1799000025,
+  "notes": "Promotion works. chess.com stacks the choices down the file from the promotion square - queen, knight, rook, bishop - so Notchy clicks the one Stockfish asked for instead of leaving the picker open and stopping there.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000025.zip",
+  "sha256": "32dfb9f63be703ecb4baa388502466a654280782cbeca5db3114aefdd9eaada0"
 }
