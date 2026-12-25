@@ -1,0 +1,6 @@
+{
+  "build": 1798183863,
+  "notes": "Baseline: in-app updater, identical to your current build. Confirms the update feed works end to end.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/eitan/main/notchy/notchy-1798183863.zip",
+  "sha256": "e1277641e50669bf824668f6f37711e1f17187c139edcd18c9325ab047bb5ae0"
+}
