@@ -1,6 +1,6 @@
 {
-  "build": 1799000005,
-  "notes": "Naming the board now settles which one Notchy plays: 'play chess.com' or 'play chess online' uses Chrome, 'play apple chess' uses the Chess app. Plain 'play chess' still picks whichever game it finds, preferring the one in front.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000005.zip",
-  "sha256": "89f2bb3168612b0de2f6e5bfc0695b3823f2efb932c215f779f9e9a69af50424"
+  "build": 1799000006,
+  "notes": "Fixes 'no_frame_mapping': clicks at a point now carry the display mapping the executor needs, so chess.com moves actually land. Affects every point click and drag, not just chess.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000006.zip",
+  "sha256": "cead25038070f2b5e2dfa38f085a2d0b84a395dceb8f9c8cca55baa3f71f4a58"
 }
