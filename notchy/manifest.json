@@ -1,6 +1,6 @@
 {
-  "build": 1799000021,
-  "notes": "Stockfish gets the machine. It was running on one thread with 16MB of hash and a second a move, which on an M5 throws away most of its strength. Now it takes the cores, 512MB of hash and 2.5 seconds a move, and the panel says what it was given. Older Macs keep the light setup.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000021.zip",
-  "sha256": "ed163a685da0560e0af1cc35f73685fe26878e860d02ac96af57dd2407ebdc8b"
+  "build": 1799000022,
+  "notes": "Reads the board after it has stopped moving, so the engine is never asked about a position that has already changed. A dead engine now costs one move instead of the game, a position that cannot exist is never sent, and every move is written to Desktop/notchy-chess.log so a lost game can be examined rather than guessed at.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000022.zip",
+  "sha256": "8d9a45f3379f11d8ee95662565fda36b5693ad96b8fb661e4e9db9ca437eee45"
 }
