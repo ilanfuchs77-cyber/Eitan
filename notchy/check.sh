@@ -50,31 +50,14 @@ echo "=== self tests ==="
 "$APP" --test-model
 "$APP" --test-webchess
 "$APP" --test-control
-echo "=== can the local model answer in Hebrew at all ==="
-MODEL=$(curl -s http://127.0.0.1:11434/api/tags 2>/dev/null \
-  | python3 -c "import sys,json
-try:
-    names=[m['name'] for m in json.load(sys.stdin).get('models',[])]
-except Exception:
-    names=[]
-text=[n for n in names if 'embed' not in n and 'vl' not in n.lower()]
-print(text[0] if text else '')" 2>/dev/null)
-if [ -z "$MODEL" ]; then
-  echo "Ollama is not running, or has no models. Start Ollama and run this again."
-else
-  echo "model: $MODEL"
-  for THINK in false true; do
-    printf 'think=%s -> ' "$THINK"
-    curl -s http://127.0.0.1:11434/api/chat \
-      -d "{\"model\":\"$MODEL\",\"stream\":false,\"think\":$THINK,\"keep_alive\":\"30m\",\"messages\":[{\"role\":\"user\",\"content\":\"\\u05de\\u05d4 \\u05d4\\u05d1\\u05d9\\u05e8\\u05d4 \\u05e9\\u05dc \\u05d9\\u05e4\\u05df\"}]}" \
-      | python3 -c "import sys,json
-try:
-    reply=json.load(sys.stdin)['message']['content'].strip().replace(chr(10),' ')
-except Exception as e:
-    reply='(no answer: %s)' % e
-print(reply[:160] if reply else '(empty)')" 2>/dev/null || echo "(request failed)"
-  done
-fi
+echo "=== the Hebrew question, asked the way the panel asks it ==="
+i=1
+while [ $i -le 3 ]; do
+  printf '%d: ' "$i"
+  "$APP" --ask "מה הבירה של יפן" 2>/dev/null | head -c 150
+  echo
+  i=$((i + 1))
+done
 
 echo "=== modelling apps on this Mac ==="
 "$APP" --apps

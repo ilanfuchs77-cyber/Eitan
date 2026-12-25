@@ -1,6 +1,6 @@
 {
-  "build": 1799000031,
-  "notes": "Hebrew is written without vowels and many words have more than one reading. Notchy now tells the model to choose the reading the question implies rather than the commonest word, and that asked about a country, birah is its capital city and never the drink.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000031.zip",
-  "sha256": "817d1452b99ae31d7ff021227c9b061606073ed9181de5e0b7e69f240e95d6bc"
+  "build": 1799000032,
+  "notes": "Notchy can now be asked a question from the command line through exactly the path the panel uses, so a check reports what you would actually see. The check script asks the Hebrew question that way three times instead of asking the model directly, which bypassed the very thing being tested.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000032.zip",
+  "sha256": "60006d8eadac543f8d33755bcbec51c8bdc702aea13ff73329c2711d76935435"
 }
