@@ -13,6 +13,9 @@ if [ -z "$B" ] || [ -z "$SRC" ]; then
   exit 1
 fi
 echo "=== build $B ==="
+# Step out of /tmp/nm first: deleting the directory the shell is standing in
+# makes every later command complain that it cannot find where it is.
+cd / 2>/dev/null || true
 rm -rf /tmp/nm
 mkdir -p /tmp/nm
 cd /tmp/nm || exit 1
