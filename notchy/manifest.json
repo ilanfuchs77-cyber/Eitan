@@ -1,6 +1,6 @@
 {
-  "build": 1799000019,
-  "notes": "Plays on a full-screen board. The executor refuses a point it cannot prove belongs to the target window, which is every point when Notchy's own overlay floats above a full-screen Chrome. Notchy now moves the cursor itself in that one case, and only while the target app is genuinely in front.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000019.zip",
-  "sha256": "1f1382d69e8154ae245459de9721dab05744fbf6e4a6aff88c169f407049bebb"
+  "build": 1799000020,
+  "notes": "Opens a website instantly. 'open chess.com' is not an app, so it used to fall through to the model and come back twelve seconds later saying nothing useful. It now opens in Chrome at once, with no thinking involved.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000020.zip",
+  "sha256": "2ce982213d983a21dc3689fae2852b2e30411a753e28b9f0bf4d94c125a3ffad"
 }
