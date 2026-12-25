@@ -1,6 +1,6 @@
 {
-  "build": 1799000018,
-  "notes": "Paste a design into the panel and Notchy builds exactly that, with no model call and no second-guessing, so a part can be corrected by hand. The instructions now say where a real feature sits and how big it is, and to leave a feature out rather than put a hole in the middle of the part.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000018.zip",
-  "sha256": "e3d6805867ea3c5521c6ca9d5efff858d835935638f8f049ffe57fb0a0a07105"
+  "build": 1799000019,
+  "notes": "Plays on a full-screen board. The executor refuses a point it cannot prove belongs to the target window, which is every point when Notchy's own overlay floats above a full-screen Chrome. Notchy now moves the cursor itself in that one case, and only while the target app is genuinely in front.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000019.zip",
+  "sha256": "1f1382d69e8154ae245459de9721dab05744fbf6e4a6aff88c169f407049bebb"
 }
