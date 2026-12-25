@@ -1,6 +1,6 @@
 {
-  "build": 1799000028,
-  "notes": "The repeated-syllable answer is caught while it is being written instead of filling the panel, and the retry no longer repeats the attempt that just failed. Settings gains an option to send 3D designs, and only designs, to the cloud model, leaving chat, screen reading, control and chess on this Mac.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000028.zip",
-  "sha256": "0eea8696221959fc9f88d47f71483500be0927a754a4bb7021c1f4e9881e6fb6"
+  "build": 1799000029,
+  "notes": "A repeating answer is cut off sooner, and the retry no longer asks the same way that produced the loop: a stronger repeat penalty and mirostat, which steers away from this failure rather than punishing it afterwards. If both attempts still loop, Notchy says so plainly instead of showing an error that explains nothing.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000029.zip",
+  "sha256": "0a7041d4697f83bdfad5ca8f434ee8603105cfa9961948f356ece0e60cb95fa1"
 }
