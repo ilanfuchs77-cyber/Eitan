@@ -1,6 +1,6 @@
 {
-  "build": 1798183863,
-  "notes": "Baseline: in-app updater, identical to your current build. Confirms the update feed works end to end.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1798183863.zip",
-  "sha256": "e1277641e50669bf824668f6f37711e1f17187c139edcd18c9325ab047bb5ae0"
+  "build": 1799000000,
+  "notes": "Plays Apple Chess for real. Reads the board through Accessibility (exact, no screenshots), picks a move with Stockfish, then clicks the two squares. Say \"play chess\" in Notchy. Esc twice stops it.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000000.zip",
+  "sha256": "21ca9c58e14f7893c7fa04d52f9230c3ee5308e8fca6880bce1febc97df11e1c"
 }
