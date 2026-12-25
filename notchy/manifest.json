@@ -1,6 +1,6 @@
 {
-  "build": 1799000010,
-  "notes": "Fixes the name clash that stopped 1799000009 building. Same 3D modelling: say what you want and Notchy writes an STL to Desktop/Notchy Models.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000010.zip",
-  "sha256": "ce6f085ce3993e7e64973f3adc475f8955d316226be7e4e2edf2ac2525125180"
+  "build": 1799000011,
+  "notes": "Fixes a real modelling bug the self-test caught: a cylinder measured distance to its own axis instead of to its wall, so holes drilled through a part did not register. Cylinders and cones are now correct inside and out.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000011.zip",
+  "sha256": "cc2dc3c9332b9e5f066bd3fbfc519d3666b4f7064067acecb41fefabb07ade8b"
 }
