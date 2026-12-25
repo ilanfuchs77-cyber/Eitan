@@ -1,6 +1,6 @@
 {
-  "build": 1799000008,
-  "notes": "3D modelling for printing. Say what you want in plain words and Notchy writes a solid STL to Desktop/Notchy Models, then offers to open it in your slicer. Cubes, plates, spheres, cylinders, tubes, washers, cones, rings, with holes and rounded corners. Nothing to install.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000008.zip",
-  "sha256": "36504e1950f49b4d909dc42ddac68ec2d7f4c4d3a61a5dc937450daf5411f63b"
+  "build": 1799000009,
+  "notes": "Fixes the build error in 1799000008: handing the file to a slicer is an async call and needed awaiting. Same 3D modelling as that build.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000009.zip",
+  "sha256": "ba8caf72a85d808b02277f9cd601b99f3abf3f3dcccf7fdb77fcac7a781890fc"
 }
