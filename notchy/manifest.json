@@ -1,6 +1,6 @@
 {
-  "build": 1799000027,
-  "notes": "Pasting into the panel works, along with cut, copy, select all and undo. And the conversation is now kept whatever answered it: a chess move, a part, a web page or a click is remembered the same way a model answer always was, so changing the subject no longer starts a new chat.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000027.zip",
-  "sha256": "da2d3732f6658f8a0becc0c5c11ec25aee3908d477904ad1ec70a4630a7a8748"
+  "build": 1799000028,
+  "notes": "The repeated-syllable answer is caught while it is being written instead of filling the panel, and the retry no longer repeats the attempt that just failed. Settings gains an option to send 3D designs, and only designs, to the cloud model, leaving chat, screen reading, control and chess on this Mac.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000028.zip",
+  "sha256": "0eea8696221959fc9f88d47f71483500be0927a754a4bb7021c1f4e9881e6fb6"
 }
