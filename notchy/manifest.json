@@ -1,6 +1,6 @@
 {
-  "build": 1799000032,
-  "notes": "Notchy can now be asked a question from the command line through exactly the path the panel uses, so a check reports what you would actually see. The check script asks the Hebrew question that way three times instead of asking the model directly, which bypassed the very thing being tested.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000032.zip",
-  "sha256": "60006d8eadac543f8d33755bcbec51c8bdc702aea13ff73329c2711d76935435"
+  "build": 1799000033,
+  "notes": "An answer that loops and then recovers is now caught: a unit repeated over and over is degeneration long before it covers half the text, which is why the English stutter got through. And the model is chosen by what the question needs - the small model for a short question, the large one for a long or hard one - instead of by how much memory the Mac has.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000033.zip",
+  "sha256": "62534f3c472bef355ab3b8dd363c571e1c80e0e6cdbf760e81fa1f5dee4222d4"
 }
