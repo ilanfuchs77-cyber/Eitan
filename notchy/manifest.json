@@ -1,6 +1,6 @@
 {
-  "build": 1799000001,
-  "notes": "Plays Apple Chess for real: reads the board through Accessibility, picks a move with Stockfish, clicks the two squares. Say \"play chess\"; Esc twice stops it. Install Update from File has been removed from the menu.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000001.zip",
-  "sha256": "5811e2196c8f769edd2c008ca86114e41ecc9ba6490daef8ac338f5c09509b54"
+  "build": 1799000002,
+  "notes": "Chess: understands many more ways of asking (play the game, continue, keep playing, your turn, next move, and Hebrew), and no longer abandons a game when Chess briefly hides the board behind a sheet. Questions like 'what is the best move?' still get an answer instead of starting a game.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000002.zip",
+  "sha256": "9ef1464215ece10afe26d018d0ad0c5291c22c5a9aafeec9bb7376dfc068a079"
 }
