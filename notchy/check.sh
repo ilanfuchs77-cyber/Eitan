@@ -30,6 +30,22 @@ if [ ! -x "$APP" ]; then
   echo "It did not build, so there is nothing to test."
   exit 1
 fi
+echo "=== the app you are actually running ==="
+INSTALLED="$HOME/Desktop/NotchyFixed/NotchyDive/Notchy Dive.app/Contents/Info.plist"
+if [ -f "$INSTALLED" ]; then
+  HAVE=$(defaults read "$INSTALLED" CFBundleVersion 2>/dev/null || echo "unreadable")
+  echo "installed: $HAVE"
+  echo "newest:    $B"
+  if [ "$HAVE" = "$B" ]; then
+    echo "-> up to date"
+  else
+    echo "-> OUT OF DATE. Nothing tested below is running yet."
+    echo "-> Use Check for Updates, then Update and Restart."
+  fi
+else
+  echo "no installed app found at ~/Desktop/NotchyFixed/NotchyDive"
+fi
+
 echo "=== self tests ==="
 "$APP" --test-model
 "$APP" --test-webchess
