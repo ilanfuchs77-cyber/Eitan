@@ -31,8 +31,21 @@ if [ ! -x "$APP" ]; then
   exit 1
 fi
 echo "=== the app you are actually running ==="
-INSTALLED="$HOME/Desktop/NotchyFixed/NotchyDive/Notchy Dive.app/Contents/Info.plist"
+# The app can live anywhere - it was moved to /Applications - so look for
+# it rather than assuming the folder it was first installed into.
+INSTALLED=""
+for C in "/Applications/NotchyDive/Notchy Dive.app" \
+         "/Applications/Notchy Dive.app" \
+         "$HOME/Applications/Notchy Dive.app" \
+         "$HOME/Desktop/NotchyFixed/NotchyDive/Notchy Dive.app"; do
+  [ -f "$C/Contents/Info.plist" ] && { INSTALLED="$C/Contents/Info.plist"; break; }
+done
+if [ -z "$INSTALLED" ]; then
+  C=$(mdfind -name "Notchy Dive" 2>/dev/null | grep '\.app$' | grep -v '\.previous\.app$' | head -1)
+  [ -n "$C" ] && INSTALLED="$C/Contents/Info.plist"
+fi
 if [ -f "$INSTALLED" ]; then
+  echo "at: $(dirname "$(dirname "$INSTALLED")")"
   HAVE=$(defaults read "$INSTALLED" CFBundleVersion 2>/dev/null || echo "unreadable")
   echo "installed: $HAVE"
   echo "newest:    $B"
@@ -43,7 +56,7 @@ if [ -f "$INSTALLED" ]; then
     echo "-> Use Check for Updates, then Update and Restart."
   fi
 else
-  echo "no installed app found at ~/Desktop/NotchyFixed/NotchyDive"
+  echo "no installed app found anywhere on this Mac"
 fi
 
 echo "=== every copy of Notchy on this Mac ==="
