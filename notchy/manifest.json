@@ -1,6 +1,6 @@
 {
-  "build": 1799000012,
-  "notes": "Models complex parts, not just primitives. Anything beyond a plain shape is designed as a script - any combination of solids, booleans, repeats, rotations and fillets - and built by the same kernel. Simple shapes still cost no API call.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000012.zip",
-  "sha256": "5fde82668c21a81eac8bc13be36697e9daff1ae3fd306dda4fe75a7c30e69232"
+  "build": 1799000013,
+  "notes": "Designs parts that actually work. A case, box or holder is now built as an outer solid minus an inner cavity instead of a block, with worked examples to copy, a hollow operation, real dimensions for common objects, and a check that asks again if a container comes back solid. The design is saved next to the STL.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000013.zip",
+  "sha256": "21ac7e2d9e4b44d42d3c9a20236afc1d29f9d59869eb448622b83267f06af77d"
 }
