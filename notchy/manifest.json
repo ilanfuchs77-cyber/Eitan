@@ -1,6 +1,6 @@
 {
-  "build": 1799000016,
-  "notes": "Blender now imports the part instead of refusing to open it. Asking Blender to open an STL makes it try to read it as a .blend file, so Notchy starts Blender on a line of its own Python, clears the default cube, imports the mesh and frames it.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000016.zip",
-  "sha256": "a8cebc300795ea081ffd32b0a8ef13304204fd6454935d6018c082e4d41b4bd9"
+  "build": 1799000017,
+  "notes": "Catches cuts that miss. A hole placed where the part is not removes nothing, which is how the iPhone case came out with no camera opening. Notchy now builds the design, finds cuts that remove nothing, says so and asks again. The instructions say where a cut has to be, and the bracket's screw holes are labelled so they stop being copied into other parts.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000017.zip",
+  "sha256": "1768d26cc498c009ae0a7eca115f1f165ef8f703a0a24e02a0dc30d4d884fd85"
 }
