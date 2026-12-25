@@ -1,6 +1,6 @@
 {
-  "build": 1799000004,
-  "notes": "Plays chess.com in Chrome as well as Apple Chess. Notchy asks Chrome for the exact position, picks a move with Stockfish and clicks the two squares. Say 'play chess' and it uses whichever board it finds. Needs Chrome's View > Developer > Allow JavaScript from Apple Events.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000004.zip",
-  "sha256": "c5b5e1b831ee63bfeb882cd363e2fe4063f04ffacfa04205eee79070f622c08a"
+  "build": 1799000005,
+  "notes": "Naming the board now settles which one Notchy plays: 'play chess.com' or 'play chess online' uses Chrome, 'play apple chess' uses the Chess app. Plain 'play chess' still picks whichever game it finds, preferring the one in front.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000005.zip",
+  "sha256": "89f2bb3168612b0de2f6e5bfc0695b3823f2efb932c215f779f9e9a69af50424"
 }
