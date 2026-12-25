@@ -3,7 +3,9 @@
 # Touches nothing in /Applications and nothing you have installed.
 set -u
 FEED="https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/manifest.json"
-M=$(curl -sL "$FEED")
+# GitHub's edge caches the manifest for a few minutes per location, which
+# silently tests the previous build. Ask for it fresh every time.
+M=$(curl -sL -H 'Cache-Control: no-cache' -H 'Pragma: no-cache' "$FEED?t=$(date +%s)")
 B=$(printf '%s' "$M" | sed -n 's/.*"build": *\([0-9]*\).*/\1/p')
 SRC=$(printf '%s' "$M" | sed -n 's/.*"source": *"\([^"]*\)".*/\1/p')
 if [ -z "$B" ] || [ -z "$SRC" ]; then
