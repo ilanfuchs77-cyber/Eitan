@@ -1,6 +1,6 @@
 {
-  "build": 1799000015,
-  "notes": "Fixes the hollowness check, which sampled the faces of a part where the distance is exactly zero and so judged a solid cube to be mostly empty. It now samples the middle of each cell.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000015.zip",
-  "sha256": "9dfbaaaa9a86da79e36068ca62d60518a397b55d4a94e9d87366124662708a9c"
+  "build": 1799000016,
+  "notes": "Blender now imports the part instead of refusing to open it. Asking Blender to open an STL makes it try to read it as a .blend file, so Notchy starts Blender on a line of its own Python, clears the default cube, imports the mesh and frames it.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000016.zip",
+  "sha256": "a8cebc300795ea081ffd32b0a8ef13304204fd6454935d6018c082e4d41b4bd9"
 }
