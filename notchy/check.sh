@@ -46,6 +46,23 @@ else
   echo "no installed app found at ~/Desktop/NotchyFixed/NotchyDive"
 fi
 
+echo "=== every copy of Notchy on this Mac ==="
+# Seven entries in Spotlight means seven bundles on disk, in different
+# folders. Only one of them is the one the dock and Spotlight launch.
+RUNNING=$(ps -Ao args= | grep -i "Notchy Dive.app/Contents/MacOS" | grep -v grep | head -1 | sed 's|/Contents/MacOS.*||')
+{ mdfind -name "Notchy Dive" 2>/dev/null
+  find "$HOME/Desktop" "$HOME/Downloads" "$HOME/Applications" /Applications /tmp \
+       -maxdepth 4 -name "Notchy Dive*.app" 2>/dev/null
+} | grep '\.app$' | sort -u | while read -r A; do
+  V=$(defaults read "$A/Contents/Info.plist" CFBundleVersion 2>/dev/null || echo "?")
+  MARK=""
+  [ "$A" = "$RUNNING" ] && MARK="   <<< THIS ONE IS RUNNING NOW"
+  echo "  $V  $A$MARK"
+done
+if [ -z "$RUNNING" ]; then
+  echo "  (Notchy is not running at the moment)"
+fi
+
 echo "=== self tests ==="
 "$APP" --test-model
 "$APP" --test-webchess
