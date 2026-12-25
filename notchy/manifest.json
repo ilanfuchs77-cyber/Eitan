@@ -1,6 +1,6 @@
 {
-  "build": 1799000011,
-  "notes": "Fixes a real modelling bug the self-test caught: a cylinder measured distance to its own axis instead of to its wall, so holes drilled through a part did not register. Cylinders and cones are now correct inside and out.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000011.zip",
-  "sha256": "cc2dc3c9332b9e5f066bd3fbfc519d3666b4f7064067acecb41fefabb07ade8b"
+  "build": 1799000012,
+  "notes": "Models complex parts, not just primitives. Anything beyond a plain shape is designed as a script - any combination of solids, booleans, repeats, rotations and fillets - and built by the same kernel. Simple shapes still cost no API call.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000012.zip",
+  "sha256": "5fde82668c21a81eac8bc13be36697e9daff1ae3fd306dda4fe75a7c30e69232"
 }
