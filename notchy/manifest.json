@@ -1,6 +1,6 @@
 {
-  "build": 1799000013,
-  "notes": "Designs parts that actually work. A case, box or holder is now built as an outer solid minus an inner cavity instead of a block, with worked examples to copy, a hollow operation, real dimensions for common objects, and a check that asks again if a container comes back solid. The design is saved next to the STL.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000013.zip",
-  "sha256": "21ac7e2d9e4b44d42d3c9a20236afc1d29f9d59869eb448622b83267f06af77d"
+  "build": 1799000014,
+  "notes": "Finds the modelling apps on this Mac, says what each is for, and opens one so you can watch. A design can now be handed to OpenSCAD as readable source rather than a finished mesh, so the part builds on screen and you can change a number and press F5. QIDI Studio and other slicers are recognised now.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000014.zip",
+  "sha256": "74dee12039916f1d8c8350596b43fbf5939ed6914f29138d365f62b11ff3a78c"
 }
