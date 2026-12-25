@@ -1,6 +1,6 @@
 {
-  "build": 1799000029,
-  "notes": "A repeating answer is cut off sooner, and the retry no longer asks the same way that produced the loop: a stronger repeat penalty and mirostat, which steers away from this failure rather than punishing it afterwards. If both attempts still loop, Notchy says so plainly instead of showing an error that explains nothing.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000029.zip",
-  "sha256": "0a7041d4697f83bdfad5ca8f434ee8603105cfa9961948f356ece0e60cb95fa1"
+  "build": 1799000030,
+  "notes": "The Hebrew loop was the sampling temperature, not the model. Asked at Ollama's own default the model answers cleanly; asked at 0.3, as Notchy was asking, it repeats one syllable until it runs out of room. Notchy now asks at 0.7.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000030.zip",
+  "sha256": "027bed3325c621a8ca9f95f4bec2a456a54a78c84e01f827e888be583cfb3a21"
 }
