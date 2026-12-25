@@ -1,6 +1,6 @@
 {
-  "build": 1799000014,
-  "notes": "Finds the modelling apps on this Mac, says what each is for, and opens one so you can watch. A design can now be handed to OpenSCAD as readable source rather than a finished mesh, so the part builds on screen and you can change a number and press F5. QIDI Studio and other slicers are recognised now.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000014.zip",
-  "sha256": "74dee12039916f1d8c8350596b43fbf5939ed6914f29138d365f62b11ff3a78c"
+  "build": 1799000015,
+  "notes": "Fixes the hollowness check, which sampled the faces of a part where the distance is exactly zero and so judged a solid cube to be mostly empty. It now samples the middle of each cell.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000015.zip",
+  "sha256": "9dfbaaaa9a86da79e36068ca62d60518a397b55d4a94e9d87366124662708a9c"
 }
