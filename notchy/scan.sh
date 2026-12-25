@@ -2,8 +2,20 @@
 # Finds every Notchy bundle on this Mac and says which are worth keeping.
 # Read-only: it does not delete anything. It prints the commands to do that.
 set -u
-KEEP="$HOME/Desktop/NotchyFixed/NotchyDive/Notchy Dive.app"
-BACKUP="$HOME/Desktop/NotchyFixed/NotchyDive/Notchy Dive.previous.app"
+# Find the real app rather than assuming where it was first installed.
+# Getting this wrong told the user to delete their own app.
+KEEP=""
+for C in "/Applications/NotchyDive/Notchy Dive.app" \
+         "/Applications/Notchy Dive.app" \
+         "$HOME/Applications/Notchy Dive.app" \
+         "$HOME/Desktop/NotchyFixed/NotchyDive/Notchy Dive.app"; do
+  [ -d "$C" ] && { KEEP="$C"; break; }
+done
+if [ -z "$KEEP" ]; then
+  KEEP=$(mdfind -name "Notchy Dive" 2>/dev/null | grep '\.app$' |
+         grep -v '\.previous\.app$' | head -1)
+fi
+BACKUP="$(dirname "$KEEP")/Notchy Dive.previous.app"
 RUNNING=$(ps -Ao args= | grep -i "Notchy Dive.app/Contents/MacOS" | grep -v grep | head -1 | sed 's|/Contents/MacOS.*||')
 
 LIST=$({ mdfind -name "Notchy Dive" 2>/dev/null
@@ -11,6 +23,9 @@ LIST=$({ mdfind -name "Notchy Dive" 2>/dev/null
               /Applications /tmp -maxdepth 5 -name "Notchy Dive*.app" 2>/dev/null
        } | grep '\.app$' | sort -u)
 
+if [ -z "$KEEP" ]; then
+  echo "I could not find an installed Notchy. Delete nothing below."
+fi
 echo "=== every Notchy bundle on this Mac ==="
 printf '%s\n' "$LIST" | while read -r A; do
   [ -d "$A" ] || continue
@@ -41,7 +56,7 @@ printf '%s\n' "$LIST" | while read -r A; do
   [ -d "$A" ] || continue
   case "$A" in
     "$KEEP"|"$BACKUP"|/tmp/*) ;;
-    *) printf '  rm -rf "%s"\n' "$A" ;;
+    *) [ -n "$KEEP" ] && printf '  rm -rf "%s"\n' "$A" ;;
   esac
 done
 echo "  (nothing was deleted - these are just the commands)"
