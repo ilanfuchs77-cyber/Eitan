@@ -1,6 +1,6 @@
 {
-  "build": 1799000026,
-  "notes": "Clicking by name now survives punctuation and typos: Save As with an ellipsis, Sign-In with a hyphen, and setings for Settings all find their control, and when nothing matches Notchy names the closest ones instead of whatever came first. Modelling now catches a cut sealed inside the part, which hollows out the middle instead of opening a hole through a face.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000026.zip",
-  "sha256": "14389e0a497577b526de4b1c1ae90b8e21a852736cdfd9f5ac9cf9058c6086c1"
+  "build": 1799000027,
+  "notes": "Pasting into the panel works, along with cut, copy, select all and undo. And the conversation is now kept whatever answered it: a chess move, a part, a web page or a click is remembered the same way a model answer always was, so changing the subject no longer starts a new chat.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000027.zip",
+  "sha256": "da2d3732f6658f8a0becc0c5c11ec25aee3908d477904ad1ec70a4630a7a8748"
 }
