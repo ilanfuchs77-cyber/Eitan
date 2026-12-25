@@ -1,6 +1,6 @@
 {
-  "build": 1799000020,
-  "notes": "Opens a website instantly. 'open chess.com' is not an app, so it used to fall through to the model and come back twelve seconds later saying nothing useful. It now opens in Chrome at once, with no thinking involved.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000020.zip",
-  "sha256": "2ce982213d983a21dc3689fae2852b2e30411a753e28b9f0bf4d94c125a3ffad"
+  "build": 1799000021,
+  "notes": "Stockfish gets the machine. It was running on one thread with 16MB of hash and a second a move, which on an M5 throws away most of its strength. Now it takes the cores, 512MB of hash and 2.5 seconds a move, and the panel says what it was given. Older Macs keep the light setup.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000021.zip",
+  "sha256": "ed163a685da0560e0af1cc35f73685fe26878e860d02ac96af57dd2407ebdc8b"
 }
