@@ -1,6 +1,6 @@
 {
-  "build": 1799000017,
-  "notes": "Catches cuts that miss. A hole placed where the part is not removes nothing, which is how the iPhone case came out with no camera opening. Notchy now builds the design, finds cuts that remove nothing, says so and asks again. The instructions say where a cut has to be, and the bracket's screw holes are labelled so they stop being copied into other parts.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000017.zip",
-  "sha256": "1768d26cc498c009ae0a7eca115f1f165ef8f703a0a24e02a0dc30d4d884fd85"
+  "build": 1799000018,
+  "notes": "Paste a design into the panel and Notchy builds exactly that, with no model call and no second-guessing, so a part can be corrected by hand. The instructions now say where a real feature sits and how big it is, and to leave a feature out rather than put a hole in the middle of the part.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000018.zip",
+  "sha256": "e3d6805867ea3c5521c6ca9d5efff858d835935638f8f049ffe57fb0a0a07105"
 }
