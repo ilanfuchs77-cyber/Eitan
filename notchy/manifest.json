@@ -1,6 +1,6 @@
 {
-  "build": 1799000003,
-  "notes": "General computer control. Notchy can now see every button, link, field and menu in the app in front, and click, type, press shortcuts, walk the menu bar and drag. Anything that looks irreversible asks first. Esc twice stops it. Try: 'what can I click', 'click Save', 'press cmd+s', 'menu File > Save', 'type hello'.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000003.zip",
-  "sha256": "db6fb5dd70a962c50aba920313219ca24bea6df69375b4a02a79e8de7bd52f09"
+  "build": 1799000004,
+  "notes": "Plays chess.com in Chrome as well as Apple Chess. Notchy asks Chrome for the exact position, picks a move with Stockfish and clicks the two squares. Say 'play chess' and it uses whichever board it finds. Needs Chrome's View > Developer > Allow JavaScript from Apple Events.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000004.zip",
+  "sha256": "c5b5e1b831ee63bfeb882cd363e2fe4063f04ffacfa04205eee79070f622c08a"
 }
