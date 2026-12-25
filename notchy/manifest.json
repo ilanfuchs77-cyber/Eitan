@@ -1,6 +1,6 @@
 {
-  "build": 1799000000,
-  "notes": "Plays Apple Chess for real. Reads the board through Accessibility (exact, no screenshots), picks a move with Stockfish, then clicks the two squares. Say \"play chess\" in Notchy. Esc twice stops it.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000000.zip",
-  "sha256": "21ca9c58e14f7893c7fa04d52f9230c3ee5308e8fca6880bce1febc97df11e1c"
+  "build": 1799000001,
+  "notes": "Plays Apple Chess for real: reads the board through Accessibility, picks a move with Stockfish, clicks the two squares. Say \"play chess\"; Esc twice stops it. Install Update from File has been removed from the menu.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000001.zip",
+  "sha256": "5811e2196c8f769edd2c008ca86114e41ecc9ba6490daef8ac338f5c09509b54"
 }
