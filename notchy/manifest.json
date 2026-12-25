@@ -1,6 +1,6 @@
 {
-  "build": 1799000025,
-  "notes": "Promotion works. chess.com stacks the choices down the file from the promotion square - queen, knight, rook, bishop - so Notchy clicks the one Stockfish asked for instead of leaving the picker open and stopping there.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000025.zip",
-  "sha256": "32dfb9f63be703ecb4baa388502466a654280782cbeca5db3114aefdd9eaada0"
+  "build": 1799000026,
+  "notes": "Clicking by name now survives punctuation and typos: Save As with an ellipsis, Sign-In with a hyphen, and setings for Settings all find their control, and when nothing matches Notchy names the closest ones instead of whatever came first. Modelling now catches a cut sealed inside the part, which hollows out the middle instead of opening a hole through a face.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000026.zip",
+  "sha256": "14389e0a497577b526de4b1c1ae90b8e21a852736cdfd9f5ac9cf9058c6086c1"
 }
