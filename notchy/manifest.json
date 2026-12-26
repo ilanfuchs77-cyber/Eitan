@@ -1,6 +1,6 @@
 {
-  "build": 1799000037,
-  "notes": "The stutter was never the model. Ollama sends the whole message so far on every streaming event and Notchy added each one to the last, so the panel printed every prefix of the answer in turn - I, I c, I ca - which read like a loop. Three builds chased it as if it were the model's fault. Fixed where it actually was.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000037.zip",
-  "sha256": "27e913d614c2a4d597881c5559ab7acbe3efda745f0417aff9b83c3750c5266e"
+  "build": 1799000038,
+  "notes": "A setting to stop Notchy opening Ollama at all: Settings, Never open Ollama by itself. With it on, a question that needs the local model says Ollama is not running and asks you to start it. Carries the streaming fix from 37.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000038.zip",
+  "sha256": "e59761f29cc4e9727a6376b6390de33e6682bd4db9bd2c00f5b9032bb38508fb"
 }
