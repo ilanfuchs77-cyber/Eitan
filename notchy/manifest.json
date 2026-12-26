@@ -1,6 +1,6 @@
 {
-  "build": 1799000038,
-  "notes": "A setting to stop Notchy opening Ollama at all: Settings, Never open Ollama by itself. With it on, a question that needs the local model says Ollama is not running and asks you to start it. Carries the streaming fix from 37.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000038.zip",
-  "sha256": "e59761f29cc4e9727a6376b6390de33e6682bd4db9bd2c00f5b9032bb38508fb"
+  "build": 1799000039,
+  "notes": "\"open new document\" now looks at the screen before saying it cannot find an app. A thing you ask to open is a button in front of you far more often than an application nobody has installed, so when no such app exists Notchy tries clicking a control with that name instead.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000039.zip",
+  "sha256": "22bceae62c06eed44be9ffe8d09ef55b7aab0ed1571db98e8d80c671f02b57f0"
 }
