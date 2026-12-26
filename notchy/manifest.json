@@ -1,6 +1,6 @@
 {
-  "build": 1799000034,
-  "notes": "Blender now builds the design itself out of real objects with live modifiers, instead of swallowing a finished mesh - move a cutter and the part follows. And a part asked to be open that comes back sealed shut is caught before you see it, which is why that box had no opening.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000034.zip",
-  "sha256": "0607f509eb3a9204861156c36bf7579a6deafcb26e10579517bceeb7179e1c41"
+  "build": 1799000035,
+  "notes": "The updater now says what actually went wrong. macOS stops an app from changing another app inside /Applications and reports it as a file that does not exist, which was the useless message. It is checked before anything is moved, and every other failure names the path it failed on. Also includes the Blender build and the sealed-part check from 34.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000035.zip",
+  "sha256": "9f1ed78120e4cb689c672413e05efff9f767242764f8a655c8677dd83e5c9005"
 }
