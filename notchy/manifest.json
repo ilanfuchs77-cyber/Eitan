@@ -1,6 +1,6 @@
 {
-  "build": 1799000036,
-  "notes": "Notchy no longer opens Ollama when it starts. The launch warm-up only preloads the model if Ollama is already running; otherwise your first question starts it, as before. Carries the clearer update failure from 35, and the Blender build and sealed-part check from 34.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000036.zip",
-  "sha256": "58685712703136616b83ce650994731e0b7cfcf5eb6bd7596d60df1a8ab5bf5d"
+  "build": 1799000037,
+  "notes": "The stutter was never the model. Ollama sends the whole message so far on every streaming event and Notchy added each one to the last, so the panel printed every prefix of the answer in turn - I, I c, I ca - which read like a loop. Three builds chased it as if it were the model's fault. Fixed where it actually was.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000037.zip",
+  "sha256": "27e913d614c2a4d597881c5559ab7acbe3efda745f0417aff9b83c3750c5266e"
 }
