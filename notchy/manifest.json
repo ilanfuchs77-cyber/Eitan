@@ -1,6 +1,6 @@
 {
-  "build": 1799000035,
-  "notes": "The updater now says what actually went wrong. macOS stops an app from changing another app inside /Applications and reports it as a file that does not exist, which was the useless message. It is checked before anything is moved, and every other failure names the path it failed on. Also includes the Blender build and the sealed-part check from 34.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000035.zip",
-  "sha256": "9f1ed78120e4cb689c672413e05efff9f767242764f8a655c8677dd83e5c9005"
+  "build": 1799000036,
+  "notes": "Notchy no longer opens Ollama when it starts. The launch warm-up only preloads the model if Ollama is already running; otherwise your first question starts it, as before. Carries the clearer update failure from 35, and the Blender build and sealed-part check from 34.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000036.zip",
+  "sha256": "58685712703136616b83ce650994731e0b7cfcf5eb6bd7596d60df1a8ab5bf5d"
 }
