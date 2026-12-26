@@ -1,6 +1,6 @@
 {
-  "build": 1799000040,
-  "notes": "A short phrase that exactly names a button on the screen now presses it, with or without the word open. \"new document\" with that button in front of you is a thing to press, not a question. Only an exact name counts, so ordinary questions still go to the model.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000040.zip",
-  "sha256": "c4be2499fde2de52f456f90fecd7317b65508123f39a69fade981b3cd5bff4e0"
+  "build": 1799000041,
+  "notes": "Build 40 did not compile: giving send a default argument changed the type of the function the text field hands over on Return. Split into two, so the plain name still means the plain form.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000041.zip",
+  "sha256": "70b97dd2978fcdfbe21c6c70e9ce4661e7df73ec3fc3e609dff6f87a9f23f4ee"
 }
