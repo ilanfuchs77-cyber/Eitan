@@ -1,6 +1,6 @@
 {
-  "build": 1799000033,
-  "notes": "An answer that loops and then recovers is now caught: a unit repeated over and over is degeneration long before it covers half the text, which is why the English stutter got through. And the model is chosen by what the question needs - the small model for a short question, the large one for a long or hard one - instead of by how much memory the Mac has.",
-  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000033.zip",
-  "sha256": "62534f3c472bef355ab3b8dd363c571e1c80e0e6cdbf760e81fa1f5dee4222d4"
+  "build": 1799000034,
+  "notes": "Blender now builds the design itself out of real objects with live modifiers, instead of swallowing a finished mesh - move a cutter and the part follows. And a part asked to be open that comes back sealed shut is caught before you see it, which is why that box had no opening.",
+  "source": "https://raw.githubusercontent.com/ilanfuchs77-cyber/Eitan/main/notchy/notchy-1799000034.zip",
+  "sha256": "0607f509eb3a9204861156c36bf7579a6deafcb26e10579517bceeb7179e1c41"
 }
